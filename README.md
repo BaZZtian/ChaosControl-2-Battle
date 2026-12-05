@@ -14,7 +14,7 @@
 
 ## Get the game
 
-**No public PS5 build is available yet.** The [GitHub Releases page](https://github.com/BaZZtian/ChaosControl-2-Battle/releases) will carry the download and installation instructions when a build is ready. The [reserved Prospero Store entry](https://prosperostore.net/app/PPSA99732/) identifies this port.
+**PS5 build 00.002.014 is available on [GitHub Releases](https://github.com/BaZZtian/ChaosControl-2-Battle/releases/tag/00.002.014).** The app requires locally prepared Xbox 360 game data, including the game module and shaders. The standalone public PC preparation kit is still pending. See the [Prospero Store entry](https://prosperostore.net/app/PPSA99732/) for Store availability.
 
 ## Before you install
 
