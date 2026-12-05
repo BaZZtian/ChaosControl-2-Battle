@@ -1,0 +1,39 @@
+{
+  "ageLevel": {
+    "default": 0
+  },
+  "applicationCategoryType": 0,
+  "applicationDrmType": "free",
+  "attribute": 0,
+  "attribute2": 0,
+  "attribute3": 524352,
+  "conceptId": "99732",
+  "contentBadgeType": 1,
+  "contentId": "UP9000-PPSA99732_00-CHAOSCONTROL0000",
+  "contentVersion": "00.002.014",
+  "gameIntent": {
+    "permittedIntents": [
+      {
+        "intentType": "launchActivity"
+      }
+    ]
+  },
+  "kernel": {
+    "flexibleMemorySize": 1073741824
+  },
+  "localizedParameters": {
+    "defaultLanguage": "de-DE",
+    "de-DE": {
+      "titleName": "ChaosControl 2: Battle"
+    },
+    "en-US": {
+      "titleName": "ChaosControl 2: Battle"
+    }
+  },
+  "masterVersion": "01.00",
+  "requiredSystemSoftwareVersion": "0x0000000000000000",
+  "sdkVersion": "0x0000000000000000",
+  "titleId": "PPSA99732",
+  "versionFileUri": "",
+  "downloadDataSize": 256
+}
